@@ -1,0 +1,5 @@
+outs:
+- md5: a715cae89f24d2c2d6651ec3b85859ce
+  size: 9796214
+  hash: md5
+  path: manifest_intersection.csv

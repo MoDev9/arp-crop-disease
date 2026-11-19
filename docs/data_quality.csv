@@ -1,0 +1,8 @@
+,count
+unreadable,0
+exact_dupes_within_dataset,33
+same_image_multiple_labels,9
+pv_pd_cross_dupes,0
+plantdoc_train_test_overlap,11
+tiny_images_<100px,3
+non_RGB,13
