@@ -1,5 +1,5 @@
-data/raw/
-mlflow.db
-mlartifacts/
+.venv/
 __pycache__/
 .ipynb_checkpoints/
+.DS_Store
+/artifacts

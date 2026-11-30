@@ -1,0 +1,13 @@
+# PlantDoc filename collisions resolved during extraction on macOS
+# Source: PlantDoc-Dataset-master.zip
+# Reason: these zip entries clash with another entry when case is ignored
+# (or are exact duplicate names). macOS's case-insensitive disk would keep
+# only one, so the later entry was saved with a "__dupN" suffix instead.
+# Format: original path in zip -> path written to data/raw/plantdoc/
+
+PlantDoc-Dataset-master/train/Apple rust leaf/car1.jpg -> PlantDoc-Dataset-master/train/Apple rust leaf/car1__dup1.jpg
+PlantDoc-Dataset-master/train/Blueberry leaf/blueberry-leaf.jpg -> PlantDoc-Dataset-master/train/Blueberry leaf/blueberry-leaf__dup1.jpg
+PlantDoc-Dataset-master/train/Blueberry leaf/blueberry-leaves.jpg -> PlantDoc-Dataset-master/train/Blueberry leaf/blueberry-leaves__dup1.jpg
+PlantDoc-Dataset-master/train/Corn leaf blight/northern-corn-leaf-blight.jpg -> PlantDoc-Dataset-master/train/Corn leaf blight/northern-corn-leaf-blight__dup1.jpg
+PlantDoc-Dataset-master/train/Peach leaf/peach-leaf.jpg -> PlantDoc-Dataset-master/train/Peach leaf/peach-leaf__dup1.jpg
+PlantDoc-Dataset-master/train/Potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-showing-a60hxn.jpg -> PlantDoc-Dataset-master/train/Potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-showing-a60hxn__dup1.jpg

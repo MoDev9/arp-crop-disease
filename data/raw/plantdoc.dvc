@@ -1,0 +1,6 @@
+outs:
+- md5: 71e080c3623804afcae5542d0fcb8ac8.dir
+  size: 997050299
+  nfiles: 2582
+  hash: md5
+  path: plantdoc
